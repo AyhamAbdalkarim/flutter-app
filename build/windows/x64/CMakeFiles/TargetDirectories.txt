@@ -1,0 +1,10 @@
+C:/Flutter Final progect/flutter_application_1/build/windows/x64/CMakeFiles/INSTALL.dir
+C:/Flutter Final progect/flutter_application_1/build/windows/x64/CMakeFiles/ALL_BUILD.dir
+C:/Flutter Final progect/flutter_application_1/build/windows/x64/CMakeFiles/ZERO_CHECK.dir
+C:/Flutter Final progect/flutter_application_1/build/windows/x64/flutter/CMakeFiles/flutter_wrapper_plugin.dir
+C:/Flutter Final progect/flutter_application_1/build/windows/x64/flutter/CMakeFiles/flutter_wrapper_app.dir
+C:/Flutter Final progect/flutter_application_1/build/windows/x64/flutter/CMakeFiles/flutter_assemble.dir
+C:/Flutter Final progect/flutter_application_1/build/windows/x64/flutter/CMakeFiles/INSTALL.dir
+C:/Flutter Final progect/flutter_application_1/build/windows/x64/runner/CMakeFiles/flutter_application_1.dir
+C:/Flutter Final progect/flutter_application_1/build/windows/x64/runner/CMakeFiles/INSTALL.dir
+C:/Flutter Final progect/flutter_application_1/build/windows/x64/runner/CMakeFiles/ALL_BUILD.dir
